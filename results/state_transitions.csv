@@ -1,0 +1,4 @@
+sequence,command,previous_power,previous_brightness,current_power,current_brightness,transition
+0,SET_POWER,,,1,100,INITIAL STATE
+1,SET_BRIGHTNESS,1,100,1,69,STATE CHANGED
+2,SET_BRIGHTNESS,1,69,1,100,STATE CHANGED

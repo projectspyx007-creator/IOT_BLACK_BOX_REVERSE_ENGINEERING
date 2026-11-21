@@ -1,0 +1,16 @@
+Feature,Inferred_Result,Actual_Server_Implementation,Match
+Magic_Header,AA55,AA55,Yes
+Protocol_Version,01,01,Yes
+Command_Type,Byte_3,header[3],Yes
+Sequence_Number,Byte_4,header[4],Yes
+Payload_Length,Bytes_5_6_Big_Endian,int.from_bytes(header[5:7],big),Yes
+Payload,Byte_7_Onward,remaining[:-1],Yes
+Checksum,XOR_Bytes_2_Onward,XOR(header[2:]_+_payload),Yes
+GET_STATUS,0x01,0x01,Yes
+SET_POWER,0x02,0x02,Yes
+SET_BRIGHTNESS,0x03,0x03,Yes
+Response_Type,Request_Type_OR_0x80,message_type_|_0x80,Yes
+Success_Status,0x00,0x00,Yes
+Invalid_Value_Status,0x01,0x01,Yes
+Unknown_Command_Status,0x02,0x02,Yes
+Invalid_Checksum,Connection_Closed,Connection_Closed,Yes

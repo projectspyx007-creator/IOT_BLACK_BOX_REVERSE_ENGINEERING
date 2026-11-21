@@ -1,0 +1,14 @@
+
+Test_ID,Test_Name,Input,Observed_Result,Status
+1,Initial_Status,GET_STATUS,ON_60_PERCENT,Passed
+2,Power_ON,SET_POWER_01,ON_60_PERCENT,Passed
+3,Brightness_0,SET_BRIGHTNESS_00,ON_0_PERCENT,Passed
+4,Brightness_100,SET_BRIGHTNESS_100,ON_100_PERCENT,Passed
+5,Power_OFF,SET_POWER_00,OFF_100_PERCENT,Passed
+6,Verify_Power_OFF,GET_STATUS,OFF_100_PERCENT,Passed
+7,Repeated_Status,GET_STATUS,No_State_Change,Passed
+8,Invalid_Checksum,Wrong_Checksum,Connection_Closed,Rejected
+9,Unknown_Command,Command_99,Error_Status_02,Rejected
+10,Invalid_Brightness,Brightness_150,Error_Status_01,Rejected
+11,Invalid_Power,Power_02,Error_Status_01,Rejected
+12,Final_State_Verification,GET_STATUS,OFF_100_PERCENT,Passed
