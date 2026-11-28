@@ -1,0 +1,13 @@
+{
+  "protocol": "UDP",
+  "packets_sent": 200,
+  "packets_received": 200,
+  "packet_loss_pct": 0.0,
+  "rtt_min_ms": 3.586,
+  "rtt_max_ms": 51.584,
+  "rtt_avg_ms": 7.985,
+  "rtt_p95_ms": 20.069,
+  "jitter_ms": 6.354,
+  "total_bytes_sent": 1825,
+  "total_bytes_recv": 5026
+}

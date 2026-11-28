@@ -1,0 +1,41 @@
+[
+  {
+    "protocol": "TCP",
+    "packets_sent": 200,
+    "packets_received": 200,
+    "packet_loss_pct": 0.0,
+    "rtt_min_ms": 4.061,
+    "rtt_max_ms": 339.897,
+    "rtt_avg_ms": 9.753,
+    "rtt_p95_ms": 16.635,
+    "jitter_ms": 28.395,
+    "total_bytes_sent": 1825,
+    "total_bytes_recv": 5026
+  },
+  {
+    "protocol": "UDP",
+    "packets_sent": 200,
+    "packets_received": 200,
+    "packet_loss_pct": 0.0,
+    "rtt_min_ms": 3.586,
+    "rtt_max_ms": 51.584,
+    "rtt_avg_ms": 7.985,
+    "rtt_p95_ms": 20.069,
+    "jitter_ms": 6.354,
+    "total_bytes_sent": 1825,
+    "total_bytes_recv": 5026
+  },
+  {
+    "protocol": "WebSocket",
+    "packets_sent": 200,
+    "packets_received": 200,
+    "packet_loss_pct": 0.0,
+    "rtt_min_ms": 4.483,
+    "rtt_max_ms": 261.143,
+    "rtt_avg_ms": 11.23,
+    "rtt_p95_ms": 25.93,
+    "jitter_ms": 19.626,
+    "total_bytes_sent": 1825,
+    "total_bytes_recv": 5026
+  }
+]

@@ -1,0 +1,377 @@
+{
+  "timestamp": "2026-11-27T15:51:04.637232",
+  "target": "172.30.14.164",
+  "total_anomalies": 37,
+  "anomalies": [
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:28.481711",
+      "protocol": "TCP",
+      "seq": 32,
+      "rtt_ms": 339.897,
+      "baseline_ms": 6.137,
+      "ratio": 55.39,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:30.149560",
+      "protocol": "TCP",
+      "seq": 58,
+      "rtt_ms": 21.702,
+      "baseline_ms": 6.137,
+      "ratio": 3.54,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:30.451222",
+      "protocol": "TCP",
+      "seq": 63,
+      "rtt_ms": 18.666,
+      "baseline_ms": 6.137,
+      "ratio": 3.04,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:35.136733",
+      "protocol": "TCP",
+      "seq": 138,
+      "rtt_ms": 227.831,
+      "baseline_ms": 6.137,
+      "ratio": 37.13,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:36.771651",
+      "protocol": "TCP",
+      "seq": 166,
+      "rtt_ms": 26.339,
+      "baseline_ms": 6.137,
+      "ratio": 4.29,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:36.844018",
+      "protocol": "TCP",
+      "seq": 167,
+      "rtt_ms": 18.675,
+      "baseline_ms": 6.137,
+      "ratio": 3.04,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:40.684117",
+      "protocol": "UDP",
+      "seq": 33,
+      "rtt_ms": 51.584,
+      "baseline_ms": 6.137,
+      "ratio": 8.41,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:40.756498",
+      "protocol": "UDP",
+      "seq": 34,
+      "rtt_ms": 18.68,
+      "baseline_ms": 6.137,
+      "ratio": 3.04,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:40.948593",
+      "protocol": "UDP",
+      "seq": 37,
+      "rtt_ms": 22.173,
+      "baseline_ms": 6.137,
+      "ratio": 3.61,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:41.027459",
+      "protocol": "UDP",
+      "seq": 38,
+      "rtt_ms": 27.267,
+      "baseline_ms": 6.137,
+      "ratio": 4.44,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:41.224297",
+      "protocol": "UDP",
+      "seq": 41,
+      "rtt_ms": 26.871,
+      "baseline_ms": 6.137,
+      "ratio": 4.38,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:41.425983",
+      "protocol": "UDP",
+      "seq": 44,
+      "rtt_ms": 26.675,
+      "baseline_ms": 6.137,
+      "ratio": 4.35,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:41.643626",
+      "protocol": "UDP",
+      "seq": 47,
+      "rtt_ms": 37.777,
+      "baseline_ms": 6.137,
+      "ratio": 6.16,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:41.773288",
+      "protocol": "UDP",
+      "seq": 49,
+      "rtt_ms": 22.244,
+      "baseline_ms": 6.137,
+      "ratio": 3.62,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:41.854245",
+      "protocol": "UDP",
+      "seq": 50,
+      "rtt_ms": 28.624,
+      "baseline_ms": 6.137,
+      "ratio": 4.66,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:42.179003",
+      "protocol": "UDP",
+      "seq": 55,
+      "rtt_ms": 19.645,
+      "baseline_ms": 6.137,
+      "ratio": 3.2,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:42.251387",
+      "protocol": "UDP",
+      "seq": 56,
+      "rtt_ms": 21.306,
+      "baseline_ms": 6.137,
+      "ratio": 3.47,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:45.304450",
+      "protocol": "UDP",
+      "seq": 108,
+      "rtt_ms": 19.738,
+      "baseline_ms": 6.137,
+      "ratio": 3.22,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:47.357199",
+      "protocol": "UDP",
+      "seq": 143,
+      "rtt_ms": 20.069,
+      "baseline_ms": 6.137,
+      "ratio": 3.27,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:53.813445",
+      "protocol": "WS",
+      "seq": 46,
+      "rtt_ms": 60.679,
+      "baseline_ms": 6.137,
+      "ratio": 9.89,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:57.601428",
+      "protocol": "WS",
+      "seq": 104,
+      "rtt_ms": 30.007,
+      "baseline_ms": 6.137,
+      "ratio": 4.89,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:58.114763",
+      "protocol": "WS",
+      "seq": 111,
+      "rtt_ms": 44.034,
+      "baseline_ms": 6.137,
+      "ratio": 7.18,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:58.715199",
+      "protocol": "WS",
+      "seq": 119,
+      "rtt_ms": 19.231,
+      "baseline_ms": 6.137,
+      "ratio": 3.13,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:58.798311",
+      "protocol": "WS",
+      "seq": 120,
+      "rtt_ms": 20.721,
+      "baseline_ms": 6.137,
+      "ratio": 3.38,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:58.949886",
+      "protocol": "WS",
+      "seq": 122,
+      "rtt_ms": 29.931,
+      "baseline_ms": 6.137,
+      "ratio": 4.88,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:59.290551",
+      "protocol": "WS",
+      "seq": 127,
+      "rtt_ms": 19.995,
+      "baseline_ms": 6.137,
+      "ratio": 3.26,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:50:59.436042",
+      "protocol": "WS",
+      "seq": 129,
+      "rtt_ms": 20.526,
+      "baseline_ms": 6.137,
+      "ratio": 3.34,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:51:00.217694",
+      "protocol": "WS",
+      "seq": 137,
+      "rtt_ms": 261.143,
+      "baseline_ms": 6.137,
+      "ratio": 42.56,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:51:00.357811",
+      "protocol": "WS",
+      "seq": 139,
+      "rtt_ms": 21.474,
+      "baseline_ms": 6.137,
+      "ratio": 3.5,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:51:01.742275",
+      "protocol": "WS",
+      "seq": 160,
+      "rtt_ms": 21.822,
+      "baseline_ms": 6.137,
+      "ratio": 3.56,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:51:01.823215",
+      "protocol": "WS",
+      "seq": 161,
+      "rtt_ms": 22.478,
+      "baseline_ms": 6.137,
+      "ratio": 3.66,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:51:01.907390",
+      "protocol": "WS",
+      "seq": 162,
+      "rtt_ms": 25.93,
+      "baseline_ms": 6.137,
+      "ratio": 4.23,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:51:02.007781",
+      "protocol": "WS",
+      "seq": 163,
+      "rtt_ms": 45.326,
+      "baseline_ms": 6.137,
+      "ratio": 7.39,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:51:02.108047",
+      "protocol": "WS",
+      "seq": 164,
+      "rtt_ms": 34.079,
+      "baseline_ms": 6.137,
+      "ratio": 5.55,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:51:02.286138",
+      "protocol": "WS",
+      "seq": 166,
+      "rtt_ms": 35.201,
+      "baseline_ms": 6.137,
+      "ratio": 5.74,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:51:02.415623",
+      "protocol": "WS",
+      "seq": 167,
+      "rtt_ms": 67.287,
+      "baseline_ms": 6.137,
+      "ratio": 10.96,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T15:51:02.582214",
+      "protocol": "WS",
+      "seq": 169,
+      "rtt_ms": 24.902,
+      "baseline_ms": 6.137,
+      "ratio": 4.06,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    }
+  ]
+}

@@ -1,0 +1,2007 @@
+{
+  "timestamp": "2026-11-27T17:55:27.519667",
+  "target": "172.30.15.96",
+  "total_anomalies": 159,
+  "anomalies": [
+    {
+      "type": "HIGH_PACKET_LOSS",
+      "timestamp": "2026-11-27T17:54:09.853299",
+      "protocol": "TCP",
+      "loss_pct": 96.5,
+      "verdict": "\u26a0\ufe0f POSSIBLE DoS \u2014 96.5% packet loss detected"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:12.755224",
+      "protocol": "UDP",
+      "seq": 9,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        39,
+        209,
+        17
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:12.839387",
+      "protocol": "UDP",
+      "seq": 10,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        110,
+        181,
+        155
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:12.902450",
+      "protocol": "UDP",
+      "seq": 11,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 9,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:13.084089",
+      "protocol": "UDP",
+      "seq": 14,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 22,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:13.148137",
+      "protocol": "UDP",
+      "seq": 15,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 85,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:13.334513",
+      "protocol": "UDP",
+      "seq": 18,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 11,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:13.462057",
+      "protocol": "UDP",
+      "seq": 20,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 99,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:13.526368",
+      "protocol": "UDP",
+      "seq": 21,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 82,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:13.840605",
+      "protocol": "UDP",
+      "seq": 26,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 14,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:13.914684",
+      "protocol": "UDP",
+      "seq": 27,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        221,
+        48,
+        39
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:13.978560",
+      "protocol": "UDP",
+      "seq": 28,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 36,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:14.041292",
+      "protocol": "UDP",
+      "seq": 29,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 60,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:14.662338",
+      "protocol": "UDP",
+      "seq": 39,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 94,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:14.850642",
+      "protocol": "UDP",
+      "seq": 42,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 99,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:14.912744",
+      "protocol": "UDP",
+      "seq": 43,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        100,
+        148,
+        147
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:15.096425",
+      "protocol": "UDP",
+      "seq": 46,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 17,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:15.158573",
+      "protocol": "UDP",
+      "seq": 47,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 98,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:15.284539",
+      "protocol": "UDP",
+      "seq": 49,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        19,
+        104,
+        215
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:15.409828",
+      "protocol": "UDP",
+      "seq": 51,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 90,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:18.098125",
+      "protocol": "UDP",
+      "seq": 54,
+      "rtt_ms": 507.639,
+      "baseline_ms": 30.677,
+      "ratio": 16.55,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:18.204428",
+      "protocol": "UDP",
+      "seq": 55,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        152,
+        54,
+        62
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:18.329160",
+      "protocol": "UDP",
+      "seq": 57,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 4,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:18.391189",
+      "protocol": "UDP",
+      "seq": 58,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 92,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:20.859533",
+      "protocol": "UDP",
+      "seq": 60,
+      "rtt_ms": 354.903,
+      "baseline_ms": 30.677,
+      "ratio": 11.57,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:21.166827",
+      "protocol": "UDP",
+      "seq": 61,
+      "rtt_ms": 254.266,
+      "baseline_ms": 30.677,
+      "ratio": 8.29,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:21.343959",
+      "protocol": "UDP",
+      "seq": 63,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        82,
+        253,
+        151
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:21.405674",
+      "protocol": "UDP",
+      "seq": 64,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 34,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:21.655637",
+      "protocol": "UDP",
+      "seq": 68,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        155,
+        2,
+        252
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:21.779576",
+      "protocol": "UDP",
+      "seq": 70,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        137,
+        233,
+        83
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:21.981426",
+      "protocol": "UDP",
+      "seq": 73,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 84,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:22.045414",
+      "protocol": "UDP",
+      "seq": 74,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 22,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:22.417255",
+      "protocol": "UDP",
+      "seq": 80,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 85,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:22.546372",
+      "protocol": "UDP",
+      "seq": 82,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 53,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:22.730992",
+      "protocol": "UDP",
+      "seq": 85,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 52,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:22.795123",
+      "protocol": "UDP",
+      "seq": 86,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        116,
+        228,
+        7
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:22.977833",
+      "protocol": "UDP",
+      "seq": 89,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 98,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:23.282823",
+      "protocol": "UDP",
+      "seq": 94,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        20,
+        246,
+        242
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:23.408826",
+      "protocol": "UDP",
+      "seq": 96,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 24,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:23.656053",
+      "protocol": "UDP",
+      "seq": 100,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 48,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:23.719937",
+      "protocol": "UDP",
+      "seq": 101,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        11,
+        74,
+        49
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:26.595147",
+      "protocol": "UDP",
+      "seq": 108,
+      "rtt_ms": 450.446,
+      "baseline_ms": 30.677,
+      "ratio": 14.68,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:26.596432",
+      "protocol": "UDP",
+      "seq": 108,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        83,
+        32,
+        11
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:26.904072",
+      "protocol": "UDP",
+      "seq": 109,
+      "rtt_ms": 255.76,
+      "baseline_ms": 30.677,
+      "ratio": 8.34,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:27.310505",
+      "protocol": "UDP",
+      "seq": 110,
+      "rtt_ms": 354.471,
+      "baseline_ms": 30.677,
+      "ratio": 11.55,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:27.728638",
+      "protocol": "UDP",
+      "seq": 111,
+      "rtt_ms": 365.751,
+      "baseline_ms": 30.677,
+      "ratio": 11.92,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:28.289095",
+      "protocol": "UDP",
+      "seq": 119,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 100,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:28.534899",
+      "protocol": "UDP",
+      "seq": 123,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 100,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:28.657039",
+      "protocol": "UDP",
+      "seq": 125,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        187,
+        115,
+        187
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:28.844791",
+      "protocol": "UDP",
+      "seq": 128,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        3,
+        31,
+        250
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:28.906443",
+      "protocol": "UDP",
+      "seq": 129,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 83,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:29.223097",
+      "protocol": "UDP",
+      "seq": 134,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        239,
+        174,
+        58
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:29.349743",
+      "protocol": "UDP",
+      "seq": 136,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 47,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:29.473458",
+      "protocol": "UDP",
+      "seq": 138,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 56,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:31.684262",
+      "protocol": "UDP",
+      "seq": 141,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        162,
+        49,
+        67
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:32.051675",
+      "protocol": "UDP",
+      "seq": 147,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 41,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:32.115199",
+      "protocol": "UDP",
+      "seq": 148,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        250,
+        25,
+        80
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:32.540299",
+      "protocol": "UDP",
+      "seq": 154,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 9,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:32.605865",
+      "protocol": "UDP",
+      "seq": 155,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        87,
+        248,
+        39
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:32.668715",
+      "protocol": "UDP",
+      "seq": 156,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 68,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:32.853406",
+      "protocol": "UDP",
+      "seq": 159,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 13,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:32.918594",
+      "protocol": "UDP",
+      "seq": 160,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        215,
+        98,
+        184
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:33.104173",
+      "protocol": "UDP",
+      "seq": 163,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 33,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:33.915281",
+      "protocol": "UDP",
+      "seq": 176,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        8,
+        0,
+        33
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:34.039767",
+      "protocol": "UDP",
+      "seq": 178,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 66,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:34.102005",
+      "protocol": "UDP",
+      "seq": 179,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        20,
+        27,
+        177
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:34.172351",
+      "protocol": "UDP",
+      "seq": 180,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 38,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:34.298877",
+      "protocol": "UDP",
+      "seq": 182,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 45,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:34.361866",
+      "protocol": "UDP",
+      "seq": 183,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        250,
+        189,
+        180
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:34.423683",
+      "protocol": "UDP",
+      "seq": 184,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 30,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:34.488826",
+      "protocol": "UDP",
+      "seq": 185,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        168,
+        217,
+        66
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:34.549881",
+      "protocol": "UDP",
+      "seq": 186,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        109,
+        235,
+        165
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:37.144599",
+      "protocol": "UDP",
+      "seq": 189,
+      "rtt_ms": 416.597,
+      "baseline_ms": 30.677,
+      "ratio": 13.58,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:37.456603",
+      "protocol": "UDP",
+      "seq": 190,
+      "rtt_ms": 259.707,
+      "baseline_ms": 30.677,
+      "ratio": 8.47,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:37.457438",
+      "protocol": "UDP",
+      "seq": 190,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 52,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:37.863022",
+      "protocol": "UDP",
+      "seq": 191,
+      "rtt_ms": 351.556,
+      "baseline_ms": 30.677,
+      "ratio": 11.46,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:38.215460",
+      "protocol": "UDP",
+      "seq": 192,
+      "rtt_ms": 299.96,
+      "baseline_ms": 30.677,
+      "ratio": 9.78,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:38.678465",
+      "protocol": "UDP",
+      "seq": 193,
+      "rtt_ms": 409.797,
+      "baseline_ms": 30.677,
+      "ratio": 13.36,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:38.896169",
+      "protocol": "UDP",
+      "seq": 194,
+      "rtt_ms": 165.136,
+      "baseline_ms": 30.677,
+      "ratio": 5.38,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:38.896968",
+      "protocol": "UDP",
+      "seq": 194,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 80,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:39.022598",
+      "protocol": "UDP",
+      "seq": 196,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        142,
+        27,
+        112
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:39.834964",
+      "protocol": "WS",
+      "seq": 0,
+      "rtt_ms": 100.416,
+      "baseline_ms": 30.677,
+      "ratio": 3.27,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:40.332850",
+      "protocol": "WS",
+      "seq": 7,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 94,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:40.478279",
+      "protocol": "WS",
+      "seq": 9,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        39,
+        209,
+        17
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:40.545269",
+      "protocol": "WS",
+      "seq": 10,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        110,
+        181,
+        155
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:43.085150",
+      "protocol": "WS",
+      "seq": 12,
+      "rtt_ms": 400.58,
+      "baseline_ms": 30.677,
+      "ratio": 13.06,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:43.269404",
+      "protocol": "WS",
+      "seq": 14,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 22,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:43.343109",
+      "protocol": "WS",
+      "seq": 15,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 85,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:43.566689",
+      "protocol": "WS",
+      "seq": 18,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 11,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:46.051673",
+      "protocol": "WS",
+      "seq": 21,
+      "rtt_ms": 276.23,
+      "baseline_ms": 30.677,
+      "ratio": 9.0,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:46.052501",
+      "protocol": "WS",
+      "seq": 21,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 82,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:46.447062",
+      "protocol": "WS",
+      "seq": 26,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 14,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:46.522898",
+      "protocol": "WS",
+      "seq": 27,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        221,
+        48,
+        39
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:46.598231",
+      "protocol": "WS",
+      "seq": 28,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 36,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:48.855728",
+      "protocol": "WS",
+      "seq": 30,
+      "rtt_ms": 146.53,
+      "baseline_ms": 30.677,
+      "ratio": 4.78,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:49.481955",
+      "protocol": "WS",
+      "seq": 39,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 94,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:49.679353",
+      "protocol": "WS",
+      "seq": 42,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 99,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:49.754981",
+      "protocol": "WS",
+      "seq": 43,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        100,
+        148,
+        147
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:52.474090",
+      "protocol": "WS",
+      "seq": 47,
+      "rtt_ms": 455.678,
+      "baseline_ms": 30.677,
+      "ratio": 14.85,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:52.476660",
+      "protocol": "WS",
+      "seq": 47,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 98,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:52.818167",
+      "protocol": "WS",
+      "seq": 48,
+      "rtt_ms": 284.394,
+      "baseline_ms": 30.677,
+      "ratio": 9.27,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:52.889892",
+      "protocol": "WS",
+      "seq": 49,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        19,
+        104,
+        215
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:53.031860",
+      "protocol": "WS",
+      "seq": 51,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 90,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:53.167032",
+      "protocol": "WS",
+      "seq": 53,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        193,
+        119,
+        34
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:53.309100",
+      "protocol": "WS",
+      "seq": 55,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        152,
+        54,
+        62
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:53.449941",
+      "protocol": "WS",
+      "seq": 57,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 4,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:53.523096",
+      "protocol": "WS",
+      "seq": 58,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 92,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:53.889304",
+      "protocol": "WS",
+      "seq": 63,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        82,
+        253,
+        151
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:53.954622",
+      "protocol": "WS",
+      "seq": 64,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 34,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:56.501882",
+      "protocol": "WS",
+      "seq": 69,
+      "rtt_ms": 218.421,
+      "baseline_ms": 30.677,
+      "ratio": 7.12,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:54:56.611492",
+      "protocol": "WS",
+      "seq": 70,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        137,
+        233,
+        83
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:54:56.838133",
+      "protocol": "WS",
+      "seq": 73,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 84,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:59.367253",
+      "protocol": "WS",
+      "seq": 75,
+      "rtt_ms": 399.916,
+      "baseline_ms": 30.677,
+      "ratio": 13.04,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:54:59.583185",
+      "protocol": "WS",
+      "seq": 76,
+      "rtt_ms": 156.108,
+      "baseline_ms": 30.677,
+      "ratio": 5.09,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:55:01.932823",
+      "protocol": "WS",
+      "seq": 79,
+      "rtt_ms": 140.437,
+      "baseline_ms": 30.677,
+      "ratio": 4.58,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:55:02.002606",
+      "protocol": "WS",
+      "seq": 80,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 85,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:55:04.591166",
+      "protocol": "WS",
+      "seq": 83,
+      "rtt_ms": 406.287,
+      "baseline_ms": 30.677,
+      "ratio": 13.24,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:55:04.779527",
+      "protocol": "WS",
+      "seq": 85,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 52,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:55:04.847960",
+      "protocol": "WS",
+      "seq": 86,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        116,
+        228,
+        7
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:55:05.046183",
+      "protocol": "WS",
+      "seq": 89,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 98,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:55:05.394124",
+      "protocol": "WS",
+      "seq": 94,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        20,
+        246,
+        242
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:55:05.528661",
+      "protocol": "WS",
+      "seq": 96,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 24,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:55:06.229595",
+      "protocol": "WS",
+      "seq": 98,
+      "rtt_ms": 579.065,
+      "baseline_ms": 30.677,
+      "ratio": 18.88,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:55:08.492331",
+      "protocol": "WS",
+      "seq": 101,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        11,
+        74,
+        49
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:55:08.899687",
+      "protocol": "WS",
+      "seq": 107,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 42,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:55:08.980349",
+      "protocol": "WS",
+      "seq": 108,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        83,
+        32,
+        11
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:55:09.747729",
+      "protocol": "WS",
+      "seq": 119,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 100,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:55:10.025569",
+      "protocol": "WS",
+      "seq": 123,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 100,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:55:10.179302",
+      "protocol": "WS",
+      "seq": 125,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        187,
+        115,
+        187
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:55:10.379320",
+      "protocol": "WS",
+      "seq": 128,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        3,
+        31,
+        250
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:55:10.447480",
+      "protocol": "WS",
+      "seq": 129,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 83,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:55:10.783633",
+      "protocol": "WS",
+      "seq": 134,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        239,
+        174,
+        58
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:55:10.926267",
+      "protocol": "WS",
+      "seq": 136,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 47,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:55:11.068055",
+      "protocol": "WS",
+      "seq": 138,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 56,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:55:11.150384",
+      "protocol": "WS",
+      "seq": 139,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 18,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:55:11.296136",
+      "protocol": "WS",
+      "seq": 141,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        162,
+        49,
+        67
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:55:16.160959",
+      "protocol": "WS",
+      "seq": 149,
+      "rtt_ms": 327.925,
+      "baseline_ms": 30.677,
+      "ratio": 10.69,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:55:16.503838",
+      "protocol": "WS",
+      "seq": 154,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 9,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:55:16.572642",
+      "protocol": "WS",
+      "seq": 155,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        87,
+        248,
+        39
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:55:19.132263",
+      "protocol": "WS",
+      "seq": 157,
+      "rtt_ms": 432.177,
+      "baseline_ms": 30.677,
+      "ratio": 14.09,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:55:19.321601",
+      "protocol": "WS",
+      "seq": 159,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 13,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:55:19.968789",
+      "protocol": "WS",
+      "seq": 160,
+      "rtt_ms": 591.894,
+      "baseline_ms": 30.677,
+      "ratio": 19.29,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:55:19.969489",
+      "protocol": "WS",
+      "seq": 160,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        215,
+        98,
+        184
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:55:20.170240",
+      "protocol": "WS",
+      "seq": 163,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 33,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:55:23.126277",
+      "protocol": "WS",
+      "seq": 172,
+      "rtt_ms": 359.498,
+      "baseline_ms": 30.677,
+      "ratio": 11.72,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:55:23.443773",
+      "protocol": "WS",
+      "seq": 176,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        8,
+        0,
+        33
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:55:23.580240",
+      "protocol": "WS",
+      "seq": 178,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 66,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:55:23.655861",
+      "protocol": "WS",
+      "seq": 179,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        20,
+        27,
+        177
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "HIGH_LATENCY",
+      "timestamp": "2026-11-27T17:55:26.098878",
+      "protocol": "WS",
+      "seq": 181,
+      "rtt_ms": 323.905,
+      "baseline_ms": 30.677,
+      "ratio": 10.56,
+      "verdict": "\u26a0\ufe0f POSSIBLE MITM \u2014 Unusual latency spike (proxy overhead?)"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:55:26.173274",
+      "protocol": "WS",
+      "seq": 182,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 45,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:55:26.242937",
+      "protocol": "WS",
+      "seq": 183,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        250,
+        189,
+        180
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:55:26.311981",
+      "protocol": "WS",
+      "seq": 184,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 30,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:55:26.384513",
+      "protocol": "WS",
+      "seq": 185,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        168,
+        217,
+        66
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:55:26.456071",
+      "protocol": "WS",
+      "seq": 186,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        109,
+        235,
+        165
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:55:26.599495",
+      "protocol": "WS",
+      "seq": 188,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        121,
+        14,
+        139
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:55:26.743396",
+      "protocol": "WS",
+      "seq": 190,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 52,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "VALUE_MISMATCH",
+      "timestamp": "2026-11-27T17:55:27.022453",
+      "protocol": "WS",
+      "seq": 194,
+      "command": "SET_BRIGHTNESS",
+      "sent_value": 80,
+      "received_value": 10,
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Response brightness differs from request! Data was tampered!"
+    },
+    {
+      "type": "COLOR_MISMATCH",
+      "timestamp": "2026-11-27T17:55:27.160550",
+      "protocol": "WS",
+      "seq": 196,
+      "command": "SET_COLOR",
+      "sent_rgb": [
+        142,
+        27,
+        112
+      ],
+      "received_rgb": [
+        255,
+        0,
+        0
+      ],
+      "verdict": "\ud83d\udea8 MITM DETECTED \u2014 Color values were modified in transit!"
+    },
+    {
+      "type": "HIGH_PACKET_LOSS",
+      "timestamp": "2026-11-27T17:55:27.468783",
+      "protocol": "WS",
+      "loss_pct": 7.0,
+      "verdict": "\u26a0\ufe0f POSSIBLE DoS \u2014 7.0% packet loss detected"
+    }
+  ]
+}
